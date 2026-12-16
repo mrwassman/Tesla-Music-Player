@@ -1,0 +1,9 @@
+services:
+  tesla-player:
+    image: nginx:alpine
+    container_name: tesla-player
+    restart: unless-stopped
+    ports:
+      - "8088:80"
+    volumes:
+      - ./:/usr/share/nginx/html:ro
